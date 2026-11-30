@@ -41,8 +41,8 @@
 | 13 | Nov 23 | Revisit a DP problem (Knapsack) | [lecture 30 slides](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/Knapsack_Dynamic_Programming.pptx) ; Roughgarden Chapter 16, Section 16.5 pp. 381 - 388 | **Happy Thanksgiving Holidays!** |
 | 13 | Nov 25 | Thanksgiving - No class | - | - |
 | 13 | Nov 27 | Thanksgiving - No class | - | - |
-| 14 | Nov 30 | Flex | TBD | - |
-| 14 | Dec 2 | Strongly Connected Components (Kosaraju-Sharir algo) | - | - |
+| 14 | Nov 30 | Strongly Connected Components (Kosaraju-Sharir algo) | [lecture 31 slides](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/Strongly_Connected_Components.pptx) | [Guidelines to prepare for Final Project Presentation/Demo](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/CS383_Final_Presentation_Guide.pdf) |
+| 14 | Dec 2 | Flex | - | - |
 | 14 | Dec 4 | Project workshop |  | - | 
 | 15 | Dec 7 | Project workshop/testing |  | Project discussion/opens |
 | 15 | Dec 9 | Review |  | **Project code and report due on Dec 10 by 11:59 PM** | 
