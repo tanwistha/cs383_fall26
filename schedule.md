@@ -45,7 +45,7 @@
 | 14 | Dec 2 | Algorithms Design : Recap (Two sample problems and different techniques learned throughout the semester, to solve related questions) | [lecture 32 slides](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/Algorithms_in_the_Wild_Design_Studio_v2.pptx) | - |
 | 14 | Dec 4 | Recap: Asymptotic Notations; Project workshop | [class notes](https://github.com/tanwistha/cs383_fall26/blob/main/inclass/BigO_Omega_Theta_Proofs_Handout.pdf) | - | 
 | 15 | Dec 7 | Course Evaluations ; Project workshop/testing |  | Project discussion/opens |
-| 15 | Dec 9 | Course Review and next steps: P vs NP |  | **Project code and report due on Dec 10 by 11:59 PM** | 
+| 15 | Dec 9 | Course Review and next steps: P vs NP | [lecture 33 slides](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/CS383_Final_Lecture_Review_and_P_vs_NP.pptx) | **Project code and report due on Dec 10 by 11:59 PM** ; [Guidelines to prepare for presentation](https://github.com/tanwistha/cs383_fall26/blob/main/lectures/CS383_Final_Presentation_Guide.pdf) | 
 | 15 | Dec 11 | Reading day - No class |   | - |
 | 16 | Dec 14 | Finals week - No class |   | - |
 | 16 | Dec 16 | Final Presentation 1-4 PM (in class) |  | **Project Presentation by teams (in-class)** |
